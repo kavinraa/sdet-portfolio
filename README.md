@@ -20,16 +20,14 @@ Data: SQL (joins, aggregations, window functions, data-integrity queries)
 Domain: Fintech — payments, disbursements, wage access, performance/load testing
 ________________________________________
 📁 Projects
-1. Test Data Generator
-A config-driven Python tool that generates realistic test user data (name, email, DOB, phone, city) from a JSON config and outputs to CSV. Built for reusable, structured test data setup rather than one-off scripts. Python · JSON config · CSV
 
-2. API Test Suite — in progress
+1. API Test Suite — in progress
 A pytest-based API test suite covering CRUD operations, authentication, schema validation, and negative/boundary testing against a REST API. Python · Pytest · Requests · JSON Schema
 
-4. E2E Test Suite + CI Pipeline — planned
+2. E2E Test Suite + CI Pipeline — planned
 Playwright end-to-end tests using Page Object Model, wired into a GitHub Actions pipeline with Dockerized execution. Playwright · POM · GitHub Actions · Docker
 
-5. Capstone: Combined API + UI Framework — planned
+3. Capstone: Combined API + UI Framework — planned
 A full test framework combining API and UI automation with CI/CD, Allure reporting, and a SQL-backed data-integrity test — validating that calculated values match what's actually stored in the database. Python · Playwright · Pytest · SQL · GitHub Actions
 ________________________________________
 💡 What I bring beyond automation scripts
