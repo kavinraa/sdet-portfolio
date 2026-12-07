@@ -16,6 +16,7 @@ def test_create_user_with_empty_payload(client):
     assert "job" not in body
     assert "id" in body
     assert "createdAt" in body
+    print(response.status_code , response.json())
 
 
 def test_create_user_with_wrong_type_for_name(client):

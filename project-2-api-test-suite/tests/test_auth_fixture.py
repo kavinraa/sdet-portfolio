@@ -6,7 +6,7 @@ def test_auth_token_fixture_works(auth_token):
     assert isinstance(auth_token , str)
     assert len(auth_token) > 0
 
-def test_auth_header_fixture_works(auth_headers):       #unit test style - validating the auth header fixture
+def test_auth_header_fixture_works(auth_headers):           #unit test style - validating the auth header fixture
     assert "Authorization" in auth_headers
     assert auth_headers["Authorization"].startswith("Bearer ")
 

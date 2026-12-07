@@ -1,6 +1,5 @@
 import requests
 
-
 class APIClient:
     def __init__(self, base_url):
         self.base_url = base_url
@@ -25,12 +24,16 @@ class APIClient:
         response = requests.delete(url)
         return response
 
+    def __repr__(self):
+        return f"<APIClient base_url={self.base_url}>"
 
 
 # client = APIClient("https://reqres.in/api")
+# print(client)
 # result = client.create_user({"name" : "Morpheus" , "job" : "leader"})
-# print(result.json())
 # print(result.status_code)
 
 # result = client.get_user(2)
+# print(result.json())
+
 # print(result.json()["data"]["id"])
