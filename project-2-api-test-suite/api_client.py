@@ -1,27 +1,28 @@
 import requests
 
 class APIClient:
-    def __init__(self, base_url):
+    def __init__(self, base_url , api_key = None):
         self.base_url = base_url
+        self.headers = {"x-api-key" : api_key} if api_key else {}
 
     def get_user(self, user_id):
         url = f"{self.base_url}/users/{user_id}"
-        response = requests.get(url)
+        response = requests.get(url, headers = self.headers)
         return response
 
     def create_user(self, user_data):
         url = f"{self.base_url}/users"
-        response = requests.post(url, json = user_data)
+        response = requests.post(url, json = user_data, headers = self.headers)
         return response
 
     def update_user(self, user_id , user_data):
         url = f"{self.base_url}/users/{user_id}"
-        response = requests.put(url, json = user_data)
+        response = requests.put(url, json = user_data, headers = self.headers)
         return response
 
     def delete_user(self, user_id):
         url = f"{self.base_url}/users/{user_id}"
-        response = requests.delete(url)
+        response = requests.delete(url, headers = self.headers)
         return response
 
     def __repr__(self):
