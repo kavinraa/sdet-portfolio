@@ -9,17 +9,12 @@ About me
 I've spent the last 6 years working across QA and SDET roles, most recently at Tapcheck (fintech / earned wage access), with prior experience at Amazon Connect and Hyperface. My background is grounded in real production fintech systems — performance and load testing under real traffic constraints, SQL-based data-integrity validation and building automation that ships with the product rather than trailing behind it.
 I'm currently deepening my automation engineering skills — this repo is where that work lives.
 ________________________________________
-🛠 Tech stack
-
-Languages & frameworks: Python · Pytest · Playwright 
-
-API testing: REST, requests, schema validation (jsonschema/pydantic), Postman/Newman 
-
-CI/CD & infra: GitHub Actions · Docker 
-
-Data: SQL (joins, aggregations, window functions, data-integrity queries) 
-
-Domain: Fintech — payments, disbursements, wage access, performance/load testing
+## Tech stack
+- **Languages & frameworks:** Python · Pytest · Playwright
+- **API testing:** REST, requests, schema validation (jsonschema/pydantic), Postman/Newman
+- **CI/CD & infra:** GitHub Actions · Docker
+- **Data:** SQL (joins, aggregations, window functions, data-integrity queries)
+- **Domain:** Fintech — payments, disbursements, wage access, performance/load testing
 ________________________________________
 📁 Projects
 
