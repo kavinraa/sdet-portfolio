@@ -1,3 +1,4 @@
+from builders import UserDataBuilder 
 
 def test_create_user_returns_201(client):
     response = client.create_user({"name" : "Bruce Wayne" , "alter ego" : "Batman" })
@@ -26,3 +27,8 @@ def test_create_user_with_wrong_type_for_name(client):
     assert body["name"] == 12345
     assert isinstance(body["name"] , int)
     print(isinstance(response.json()["name"] , int))
+
+def test_create_user(client):
+    builder_data = UserDataBuilder().with_name("Kavin").with_job("Senior SDET").build()
+    response = client.create_user(builder_data)
+    assert response.status_code == 201
